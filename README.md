@@ -31,6 +31,7 @@ Traditional vision-based driver monitoring systems often struggle in dim lightin
 - Python 3.8+
 - Working webcam
 
-### Installation
-1. Clone the repository:
-    git clone https://github.com/Rakshitha2k/Driver_drowsiness_detection.git
+ ### Usage
+To launch the main real-time drowsiness detection system directly:
+```bash
+python 06_realtime_app.py
